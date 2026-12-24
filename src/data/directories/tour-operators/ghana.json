@@ -1,0 +1,124 @@
+{
+  "country": "Ghana",
+  "countryCode": "GH",
+  "lastUpdated": "2026-11-29",
+  "operators": [
+    {
+      "id": "moodofhope-tours-gh",
+      "name": "Moodofhope Tours",
+      "tagline": "Reconnect with your roots. Experience Ghana through the eyes of someone who truly loves it.",
+      "website": "https://moodofhopetours.com",
+      "websiteStatus": "live",
+      "phone": "+233 (0) 545 410 465",
+      "whatsapp": "+233 545 410 465",
+      "email": "info@moodofhopetours.com",
+      "address": {
+        "street": "Tarso St, HP 1264",
+        "city": "Ho",
+        "region": "Volta Region",
+        "country": "Ghana"
+      },
+      "operatorType": "tour_operator",
+      "ownershipType": "african_owned",
+      "diasporaFocused": true,
+      "founded": null,
+      "founderName": "Vincent Nugah",
+      "team": [
+        {
+          "name": "Vincent Nugah",
+          "role": "Founder & CEO"
+        },
+        {
+          "name": "Abigail Boso",
+          "role": "Safety & Operations Lead"
+        },
+        {
+          "name": "Paul Promise Fleku",
+          "role": "Tour Guide"
+        }
+      ],
+      "award": "2026 Volta Regional Tour Guide of the Year",
+      "tourTypes": [
+        "heritage",
+        "diaspora_roots",
+        "ecotourism",
+        "cultural",
+        "community",
+        "layover"
+      ],
+      "tours": [
+        {
+          "name": "Accra Layover Tour: History, Culture, Upcycling & Beach",
+          "duration": "Half-day",
+          "startingPriceUSD": 120,
+          "regions": ["Accra"],
+          "types": ["layover", "cultural", "heritage"]
+        },
+        {
+          "name": "Return to Your Afro Roots: The Ghana Heritage Experience",
+          "duration": null,
+          "startingPriceUSD": null,
+          "regions": ["Cape Coast", "Accra"],
+          "types": ["diaspora_roots", "heritage"]
+        },
+        {
+          "name": "Volta Region Eco-Adventure",
+          "duration": null,
+          "startingPriceUSD": null,
+          "regions": ["Volta Region"],
+          "types": ["ecotourism", "adventure"]
+        },
+        {
+          "name": "Plant a Tree in Ghana",
+          "duration": null,
+          "startingPriceUSD": null,
+          "regions": ["Volta Region"],
+          "types": ["ecotourism", "community"]
+        },
+        {
+          "name": "Eat FuFu in Ghana",
+          "duration": null,
+          "startingPriceUSD": null,
+          "regions": ["Kumasi"],
+          "types": ["cultural"]
+        },
+        {
+          "name": "Larabanga Mosque Tour",
+          "duration": null,
+          "startingPriceUSD": null,
+          "regions": ["Tamale"],
+          "types": ["heritage", "cultural"]
+        }
+      ],
+      "destinations": [
+        "Accra",
+        "Cape Coast",
+        "Kumasi",
+        "Tamale",
+        "Volta Region"
+      ],
+      "priceRange": "midrange",
+      "startingPrice": 120,
+      "languages": ["English"],
+      "groupSize": "private_only",
+      "socialImpact": {
+        "hasProgram": true,
+        "name": "Mood of Hope Foundation",
+        "description": "$10 from every tour goes directly to providing IT education -- computer labs, laptops, and training -- for underprivileged school children in the Volta Region."
+      },
+      "reviews": {
+        "sources": ["Tripadvisor", "Viator", "Google"],
+        "rating": 5.0,
+        "count": null,
+        "featuredQuote": "Finding Vince was much more than we bargained for -- a rich history lesson, a spiritually heavy visit to the slave castle, and one continuous delightful conversation. We highly recommend Vince and Mood of Hope Tours."
+      },
+      "booking": {
+        "methods": ["whatsapp", "website"],
+        "hours": "Monday to Friday 7am-6pm, Weekends 7am-5pm (Ghana time, GMT+0)"
+      },
+      "summary": "Led by award-winning guide Vincent Nugah, Moodofhope Tours offers deeply personal journeys through Ghana for diaspora travelers seeking genuine reconnection. Based in the Volta Region and covering the full country -- from Accra layovers to Cape Coast slave castles to northern mosques -- every tour is shaped by Vince's encyclopedic love of Ghanaian history and culture. With $10 from each tour funding IT education for local children, booking with Moodofhope is both a profound personal experience and a direct investment in the community.",
+      "verified": true,
+      "verifiedDate": "2026-11-29"
+    }
+  ]
+}

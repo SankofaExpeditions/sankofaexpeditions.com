@@ -1,0 +1,134 @@
+{
+  "_note": "Weekly cron research output. Each run appends findings from the top research-queue item. Data here feeds into country JSON files after iG review.",
+  "runs": [
+    {
+      "runDate": "2026-12-03",
+      "topic": "Soweto BTC",
+      "category": "bitcoin-circular-economies",
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "status": "partial — awaiting full verification",
+      "confidence": "medium",
+      "findings": {
+        "name": "Soweto BTC",
+        "xHandle": "SowetoBTC",
+        "founder": "Michael Rathebe",
+        "location": "Soweto, Gauteng, South Africa",
+        "description": "Soweto-based Bitcoin circular economy project led by Michael Rathebe. Presented at the Africa Bitcoin Circular Economy (BCE) Summit 2026 (Adopting Bitcoin Cape Town). Active presence at ABCT26. Focus appears to be Bitcoin adoption and circular economy development in Soweto township.",
+        "evidenceSources": [
+          {
+            "source": "YouTube — Africa BCE Summit 2026 (via ABCT / Adopting Bitcoin Cape Town)",
+            "title": "African BCE Summit | Soweto BTC by Michael",
+            "url": "https://www.youtube.com/results?search_query=soweto+btc+bitcoin+circular+economy",
+            "confidence": "high — title confirms name and presenter"
+          },
+          {
+            "source": "YouTube search result",
+            "title": "Michael Rathebe from SowetoBTC",
+            "confidence": "high — full name + project confirmed"
+          },
+          {
+            "source": "Soweto TV News coverage",
+            "title": "SOWETO TV NEWS | CRYPTO ENTHUSIASTS ANTICIPATE A RALLY FOLLOWING BITCOIN'S HALVING EVENT",
+            "confidence": "medium — cited project without direct link"
+          }
+        ],
+        "websiteFound": null,
+        "lightningAddress": null,
+        "geyserFound": null,
+        "btcmapFound": null,
+        "notes": "Presented at ABCT26 BCE Summit alongside Bitcoin Ekasi, BTC Shule (Kenya), Bitcoin Aves, Bitcoin Famba. This confirms active ecosystem participation. Direct website not found in this run. X profile @SowetoBTC should be verified for latest activity. Circular economy vs general adoption classification: presented at BCE Summit which focuses specifically on circular economy models — classify as bitcoin-circular-economies.",
+        "readyToAdd": false,
+        "blockers": ["No website found", "Lightning address unknown", "No BTCMap pin confirmed", "X profile activity not directly checked this run"]
+      },
+      "nextSteps": "Verify @SowetoBTC on X for latest posts, find if they have a BTCMap pin or Geyser fundraiser, confirm website if any. Consider reaching out via X DM for direct entry verification."
+    },
+    {
+      "runDate": "2026-12-10",
+      "topic": "BTC Kakuma",
+      "category": "bitcoin-circular-economies",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "status": "partial — awaiting full verification",
+      "confidence": "medium",
+      "findings": {
+        "name": "BTC Kakuma",
+        "xHandle": "btckakuma",
+        "founder": "unknown — not confirmed this run",
+        "location": "Kakuma Refugee Camp, Turkana County, Kenya",
+        "description": "Bitcoin project operating at or serving Kakuma refugee camp — one of the world's largest refugee camps (~200,000 residents, primarily South Sudanese and Congolese). Bitcoin/Lightning payments offer a compelling use case in refugee camp settings: no bank accounts required, cross-border remittances, censorship-resistant savings. Project appears active on X (@btckakuma) but website and circular economy model vs general adoption classification requires direct verification.",
+        "contextNotes": "Kakuma was established in 1992. It hosts refugees primarily from South Sudan, DRC, Burundi, Somalia, Ethiopia, and other nations. The camp has a significant informal economy. Bitcoin adoption in refugee contexts has precedent globally (Zap Uganda, Bitcoin Beach Venezuela). This would be a genuinely compelling directory entry if confirmed as a circular economy project.",
+        "evidenceSources": [
+          {
+            "source": "X handle @btckakuma listed in research-queue.json",
+            "confidence": "medium — X profile exists but content not directly reviewed this run"
+          },
+          {
+            "source": "BTCMap API — no direct Kakuma entry found in sampled elements",
+            "confidence": "low — BTCMap API may require geographic query to find pins"
+          },
+          {
+            "source": "Geyser.fund search for 'kakuma' — no matching projects returned",
+            "confidence": "medium — could be under different name or not fundraising on Geyser"
+          },
+          {
+            "source": "Wikipedia: Kakuma refugee camp context confirmed",
+            "confidence": "high — background context only, not specific to Bitcoin project"
+          }
+        ],
+        "websiteFound": null,
+        "lightningAddress": null,
+        "geyserFound": null,
+        "btcmapFound": null,
+        "readyToAdd": false,
+        "blockers": [
+          "No website found",
+          "Lightning address unknown",
+          "No BTCMap pin confirmed",
+          "X profile @btckakuma not directly reviewed — could not access X API or Nitter (offline) this run",
+          "Circular economy vs general Bitcoin adoption not yet classified",
+          "Founder/operator name not confirmed"
+        ]
+      },
+      "nextSteps": "Verify @btckakuma on X — look for recent posts, project description, any website links in bio. Search BTCMap with geographic bounds around Kakuma (lat ~3.7°N, lng ~34.9°E). Check if they have a Geyser fundraiser under a different project name. Confirm whether they operate a closed-loop circular economy or simply teach/facilitate Bitcoin usage."
+    },
+    {
+      "runDate": "2026-12-17",
+      "topic": "Bitcoin Famba",
+      "category": "bitcoin-circular-economies",
+      "country": "Mozambique",
+      "countryCode": "MZ",
+      "status": "CONFIRMED — research queue country error (listed as South Africa, is actually Mozambique)",
+      "confidence": "high",
+      "findings": {
+        "name": "Bitcoin Famba",
+        "xHandle": "BitcoinFamba",
+        "founder": "unknown — not confirmed this run, but developer JanuarioMacuacua built the frontend (GitHub: JanuarioMacuacua/Bitcoin-Famba-Frontend)",
+        "location": "Maputo & Matola, Mozambique",
+        "description": "Bitcoin Famba is a grassroots Bitcoin education and circular economy initiative based in Maputo-Matola, Mozambique. 'Famba' means 'to walk' in Changana — the local Bantu language — reflecting their philosophy that financial autonomy is a journey. Programs include: BitDevs Maputo (monthly Socratic seminars on Bitcoin Core/Lightning/Nostr/Fedimint), Trezor Academy (self-custody education), Fedi Meetup Maputo (Fedimint community custody workshops), and Bitcoin for Fairness Workshops (in partnership with Anita Posch/BFF). Also runs a Bitcoin & Skate program for youth at Luis Vinho Skate Park in Matola. Funded through Geyser: $2.4K raised / 2.5M sats, 14 contributors. Powered by Vinteum.",
+        "websiteFound": "https://bitcoin-famba.vercel.app (live) / https://bitcoinfamba.org (canonical domain per OG tags)",
+        "lightningAddress": null,
+        "geyserFound": true,
+        "geyserUrl": "https://geyser.fund (project name: bitcoinfamba — $2.4K / 2.5M sats raised from 14 contributors)",
+        "btcmapFound": null,
+        "githubOrg": "https://github.com/bitdevs-maputo",
+        "githubRepo": "https://github.com/bitdevs-maputo/bitcoin-famba",
+        "githubFrontend": "https://github.com/JanuarioMacuacua/Bitcoin-Famba-Frontend",
+        "email": "contato@bitcoinfamba.org",
+        "language": "Portuguese (Mozambique) + English",
+        "programs": [
+          "BitDevs Maputo — monthly Socratic Seminars, Whitepaper Series, Debates",
+          "Trezor Academy — structured self-custody education program",
+          "Fedi Meetup Maputo — Fedimint community custody & eCash workshops",
+          "Bitcoin for Fairness Workshops — in partnership with Anita Posch (BFF)",
+          "Bitcoin & Skate — youth empowerment at Luis Vinho Skate Park, Matola"
+        ],
+        "partnerships": ["Bitcoin for Fairness (Anita Posch)", "Vinteum (financial support)"],
+        "readyToAdd": true,
+        "blockers": ["X handle @BitcoinFamba not directly reviewed — need to confirm active", "Lightning address not confirmed", "BTCMap pin not found", "Exact founder name not on website"],
+        "importantNote": "⚠️ RESEARCH QUEUE ERROR: Bitcoin Famba is listed as 'South Africa' (countryCode: ZA) in research-queue.json. It is actually Mozambique (MZ). The queue should be corrected and this entry should go to the Mozambique bitcoin-circular-economies JSON, NOT the South Africa file."
+      },
+      "nextSteps": "1) Correct research-queue.json — change country from South Africa to Mozambique for Bitcoin Famba (or iG can remove it since research is done). 2) Create /src/data/directories/bitcoin-circular-economies/mozambique.json and add this entry. 3) Verify @BitcoinFamba on X for current activity and Lightning address. 4) Check if bitcoinfamba.org resolves (OG tags reference it but may be parked — vercel app is live). 5) Confirm Geyser project page URL."
+    }
+  ]
+}
